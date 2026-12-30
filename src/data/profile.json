@@ -1,0 +1,25 @@
+{
+  "name": "Aakash Pathak",
+  "role": "Machine Learning & Software Engineering",
+  "introduction": "I’m an Information Technology graduate interested in building intelligent, efficient and scalable software systems. My work explores machine learning, computer vision and software engineering, with a growing focus on high-performance computing and ML infrastructure.",
+  "github": "https://github.com/AvalonEnjoyer",
+  "linkedin": "https://www.linkedin.com/in/aakash-pathak-3601a4182/",
+  "email": null,
+  "resume": null,
+  "about": "I learn by building: translating model architectures into code, connecting APIs to databases, and working through the data structures behind software systems. My Bachelor of Information Technology provides the foundation; hands-on projects help me turn that foundation into practical understanding.",
+  "perspective": "Alongside technical work, my Tableau internship developed my understanding of enterprise analytics, market research and stakeholder engagement. I’m now deepening the connection between machine learning and the systems that make it useful.",
+  "education": {
+    "degree": "Bachelor of Information Technology",
+    "detail": "Network & Security · Federation University · 2023",
+    "awards": ["Two semester commendations", "One course commendation"]
+  },
+  "exploring": [
+    "Distributed machine learning",
+    "GPU acceleration & CUDA",
+    "High-performance computing",
+    "Low-latency model inference",
+    "Concurrent programming",
+    "ML infrastructure",
+    "Model optimisation"
+  ]
+}

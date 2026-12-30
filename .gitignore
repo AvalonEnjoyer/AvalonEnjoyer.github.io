@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.DS_Store
+test-results/
+
+# Local research evidence is retained in the workspace only.
+docs/sources/
+docs/content-integrity.md

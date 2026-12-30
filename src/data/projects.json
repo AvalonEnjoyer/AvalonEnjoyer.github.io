@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "foodvision-big",
+    "name": "FoodVision Big",
+    "category": "Computer vision",
+    "description": "From a food photograph to a prediction. Transfer learning with EfficientNet-B2, brought into an interactive Gradio application.",
+    "stack": ["Python", "PyTorch", "torchvision", "EfficientNet-B2", "Gradio"],
+    "challenge": "Connecting training, preprocessing and interactive inference.",
+    "outcome": "Food101 classification \u00b7 public demo",
+    "status": "Implementation",
+    "repository": "https://github.com/AvalonEnjoyer/pytorch-model-deployment",
+    "demo": "https://huggingface.co/spaces/AvalonEnjoyer/FoodVision_Big",
+    "diagram": "vision"
+  },
+  {
+    "slug": "vision-transformer",
+    "name": "Vision Transformer",
+    "category": "Deep learning",
+    "description": "A paper-to-code exploration of image patches, positional embeddings and self-attention, implemented as reusable PyTorch modules.",
+    "stack": ["Python", "PyTorch", "Transformers"],
+    "challenge": "Keeping tensor shapes consistent across attention and residual blocks.",
+    "outcome": "Custom architecture implementation",
+    "status": "Implementation",
+    "repository": "https://github.com/AvalonEnjoyer/pytorch-ViT-paper-replication",
+    "diagram": "transformer"
+  },
+  {
+    "slug": "lru-cache",
+    "name": "Key-Value Store & LRU Cache",
+    "category": "Systems",
+    "description": "A C++ exploration of cache eviction, hash-based lookup and linked-list ordering, with reader\u2013writer locking in the source.",
+    "stack": ["C++", "STL", "Hash maps", "Linked lists"],
+    "challenge": "Maintaining cache invariants as access order and values change.",
+    "outcome": "Concurrency implementation under review",
+    "status": "In development",
+    "repository": "https://github.com/AvalonEnjoyer/Thread-Safe-LRU-Cache-CPP",
+    "diagram": "cache"
+  },
+  {
+    "slug": "cloud-native-backend",
+    "name": "Cloud-Native Backend",
+    "category": "Backend",
+    "description": "A containerised FastAPI application connecting relational data, API routes and a Google Cloud deployment configuration.",
+    "stack": ["FastAPI", "PostgreSQL", "SQLModel", "Docker", "GCP"],
+    "challenge": "Coordinating API startup, database readiness and configuration.",
+    "outcome": "Docker Compose & Cloud Build configuration",
+    "status": "Implementation",
+    "repository": "https://github.com/AvalonEnjoyer/Docker-AI-Agent-Python",
+    "diagram": "backend"
+  },
+  {
+    "slug": "neuromorphic-computing",
+    "name": "Neuromorphic Computing",
+    "category": "Deep learning",
+    "description": "An exploration of spiking neural networks: leaky integrate-and-fire neurons, surrogate gradients and temporal information.",
+    "stack": ["Python", "PyTorch", "snnTorch"],
+    "challenge": "Understanding how neural computation changes over time.",
+    "outcome": "Learning & research exploration",
+    "status": "Exploration",
+    "diagram": "spikes"
+  },
+  {
+    "slug": "audio-machine-learning",
+    "name": "Audio Signal Processing",
+    "category": "Audio ML",
+    "description": "Environmental sound classification experiments exploring audio preprocessing, time\u2013frequency representations and PyTorch models.",
+    "stack": ["Python", "NumPy", "PyTorch", "Signal processing"],
+    "challenge": "Turning variable audio recordings into usable model inputs.",
+    "outcome": "ShipsEar & UrbanSound8K experiments",
+    "status": "Experiments",
+    "repository": "https://github.com/AvalonEnjoyer/Audio-classification-ShipsEar",
+    "diagram": "audio"
+  }
+]
