@@ -39,3 +39,7 @@ test('Every unique project has a case study and valid optional links', async () 
       assert.equal(new URL(link).protocol, 'https:');
   }
 });
+
+test('Default local build targets the root portfolio website', () => {
+  assert.deepEqual(siteConfig({}), { base: '/', url: 'https://AvalonEnjoyer.github.io/' });
+});

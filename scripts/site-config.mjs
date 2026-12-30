@@ -1,5 +1,5 @@
 export function siteConfig(env = process.env) {
-  const repository = env.GITHUB_REPOSITORY || 'AvalonEnjoyer/portfolio';
+  const repository = env.GITHUB_REPOSITORY || 'AvalonEnjoyer/AvalonEnjoyer.github.io';
   const [owner, name] = repository.split('/');
   const base =
     env.VITE_BASE_PATH ||

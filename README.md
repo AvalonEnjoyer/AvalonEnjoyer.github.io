@@ -69,9 +69,9 @@ Resume download is disabled by default. To enable it, review a public-safe PDF, 
 
 ## GitHub Pages deployment
 
-Repository: [AvalonEnjoyer/portfolio](https://github.com/AvalonEnjoyer/portfolio)
+Repository: [AvalonEnjoyer/AvalonEnjoyer.github.io](https://github.com/AvalonEnjoyer/AvalonEnjoyer.github.io)
 
-Site: [avalonenjoyer.github.io/portfolio](https://avalonenjoyer.github.io/portfolio/)
+Site: [avalonenjoyer.github.io](https://avalonenjoyer.github.io/)
 
 The dedicated repository uses `main` and GitHub Actions as its Pages publishing source. Pushes to `main` run lint, TypeScript, tests and the production build before deploying. Pull requests run validation without deploying. The workflow uploads only `dist/`.
 
@@ -86,7 +86,7 @@ The workflow follows [GitHub's custom Pages workflow guidance](https://docs.gith
 
 ### Base paths and destinations
 
-The active deployment is `AvalonEnjoyer/portfolio`. The configuration also supports other repository names and user sites.
+The active deployment is `AvalonEnjoyer/AvalonEnjoyer.github.io`, served at `/`. The configuration also supports other repository names and user sites.
 
 - `AvalonEnjoyer/AvalonEnjoyer.github.io`: deploy at `/`.
 - `AvalonEnjoyer/portfolio`: deploy at `/portfolio/`.
@@ -114,7 +114,7 @@ For a custom domain:
 VITE_BASE_PATH=/ SITE_URL=https://your-domain.example/ npm run build
 ```
 
-Environment values must be exported or prefixed on the build command. `.env.example` is documentation; the static generator reads process environment variables. Local builds with no deployment configuration use `/` for assets and `https://AvalonEnjoyer.github.io/portfolio/` for canonical metadata. Do not publish that build to a different URL. CI replaces the URL with actual Pages metadata.
+Environment values must be exported or prefixed on the build command. `.env.example` is documentation; the static generator reads process environment variables. Local builds with no deployment configuration use `/` for assets and `https://AvalonEnjoyer.github.io/` for canonical metadata. Do not publish that build to a different URL. CI replaces the URL with actual Pages metadata.
 
 ### Routing and SEO
 
